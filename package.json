@@ -1,0 +1,13 @@
+{
+  "name": "sinif-yilbasi-cekilisi",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "netlify dev" },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "bcryptjs": "^2.4.3",
+    "jose": "^5.9.6"
+  },
+  "devDependencies": { "netlify-cli": "^17.38.1" }
+}
